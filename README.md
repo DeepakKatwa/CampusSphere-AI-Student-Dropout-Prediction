@@ -464,21 +464,21 @@ Academic Year:
 ## 👨‍💻 Project Team
 
 - Deepak Katwa
-- Add Team Member Name
-- Add Team Member Name
-- Add Team Member Name
+- Adarsh Pattar
+- Praveen S
+- Sanjay K R
 
 ### Project Guide
 
-Add Guide Name
+Mrs.Divyashree N
 
 ### Institution
 
-Add College Name
+East Point College Of Engineering & Technology
 
 ### Department
 
-Add Department Name
+Computer Science And Engineering
 
 ---
 
